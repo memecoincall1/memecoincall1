@@ -1,36 +1,81 @@
 {
-  "username": "YOUR-USERNAME",
-  "name": "YOURNAME",
-  "role": "Your role (edit profile/config.json)",
-  "location": "Your City, Country",
-  "accent": null,
-  "photo": {
-    "file": "profile/photo.jpg",
-    "mask": "profile/photo-mask.png",
-    "crop": { "x": 40, "y": 5, "size": 335 }
-  },
+  "username": "memecoincall1",
+  "name": "DTC24520",
+  "role": "IT Student & Developer",
+  "location": "Thai Nguyen, Vietnam",
   "about": [
-    { "message": "building: what you are building now", "date": "today" },
-    { "message": "learning: what you are learning", "date": "this week" },
-    { "message": "shipped: something you shipped", "date": "last month" },
-    { "message": "init: started coding", "date": "2024" }
+    {
+      "message": "building: eqn-news-bot & experimenting with Python",
+      "date": "today"
+    },
+    {
+      "message": "learning: C#, REST, SignalR, gRPC & RabbitMQ",
+      "date": "this week"
+    },
+    {
+      "message": "shipped: CourseRegistrationSystem & web projects",
+      "date": "last month"
+    },
+    {
+      "message": "init: started my coding journey on GitHub",
+      "date": "2024"
+    }
   ],
   "stack": [
-    "JavaScript", "TypeScript", "React", "Next.js",
-    "Node.js", "HTML5", "CSS", "Tailwind CSS",
-    "Three.js", "GSAP", "Vite", "Git",
-    "GitHub", "Figma", "Vercel", "Docker"
+    "C#",
+    ".NET",
+    "Python",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Git",
+    "GitHub"
   ],
   "projects": [
-    { "name": "project-one", "url": "https://github.com/YOUR-USERNAME/project-one", "description": "One sentence about your first project.", "language": "JavaScript", "tags": ["web", "portfolio"] },
-    { "name": "project-two", "url": "https://github.com/YOUR-USERNAME/project-two", "description": "One sentence about your second project.", "language": "TypeScript", "tags": ["app", "ui"] },
-    { "name": "project-three", "url": "https://github.com/YOUR-USERNAME/project-three", "description": "One sentence about your third project.", "language": "CSS", "tags": ["design", "motion"] },
-    { "name": "project-four", "url": "https://github.com/YOUR-USERNAME/project-four", "description": "One sentence about your fourth project.", "language": "HTML", "tags": ["site", "demo"] }
+    {
+      "name": "eqn-news-bot",
+      "url": "https://github.com/memecoincall1/eqn-news-bot",
+      "description": "Automated news bot built with Python.",
+      "language": "Python",
+      "tags": ["python", "bot", "automation"]
+    },
+    {
+      "name": "CourseRegistrationSystem",
+      "url": "https://github.com/memecoincall1/CourseRegistrationSystem",
+      "description": "Course registration management system.",
+      "language": "C#",
+      "tags": ["csharp", "backend", "system"]
+    },
+    {
+      "name": "dan-koe-lost-in-20s",
+      "url": "https://github.com/memecoincall1/dan-koe-lost-in-20s",
+      "description": "Web project built with JavaScript.",
+      "language": "JavaScript",
+      "tags": ["javascript", "web", "frontend"]
+    },
+    {
+      "name": "expense-tracker",
+      "url": "https://github.com/memecoincall1/expense-tracker",
+      "description": "Simple expense tracking app in Python.",
+      "language": "Python",
+      "tags": ["python", "app", "tracker"]
+    }
   ],
   "links": [
-    { "label": "Instagram", "url": "https://instagram.com/YOUR-HANDLE" },
-    { "label": "GitHub", "url": "https://github.com/YOUR-USERNAME" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/YOUR-HANDLE" },
-    { "label": "Email", "url": "mailto:you@example.com" }
+    {
+      "label": "GitHub",
+      "url": "https://github.com/memecoincall1",
+      "icon": "github"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/TEN_TAI_KHOAN_CUA_BAN",
+      "icon": "x"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:your-email@example.com",
+      "icon": "email"
+    }
   ]
 }
