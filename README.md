@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 59 Commits, 2 PRs, 0 Issues, 0 Stars, 18 Repos, 0 followers"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 61 Commits, 2 PRs, 0 Issues, 0 Stars, 18 Repos, 0 followers"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 36.8%, HTML 18.3%, JavaScript 16.5%, Python 13.9%, CSS 8.6%, Other 6.0%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="79 contributions in the past year. Current streak 2 days. Longest streak 3 days, 13 Oct 2026 – 15 Oct 2026."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="81 contributions in the past year. Current streak 2 days. Longest streak 3 days, 13 Oct 2026 – 15 Oct 2026."></picture>
 </p>
 
 <p align="center">
