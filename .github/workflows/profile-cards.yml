@@ -41,5 +41,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: update profile cards"
-          git pull --rebase
-          git push
+          git pull --rebase -X theirs origin main || git rebase --abort
+          git push --force-with-lease
